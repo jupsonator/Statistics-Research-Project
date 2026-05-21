@@ -1,10 +1,10 @@
 \documentclass{statsmsc}
 
-\title{Statistics Research Project Title}
-\author{FORENAME SURNAME}
-\CID{01234567}
-\supervisor{SUPERVISOR NAME and COSUPERVISOR NAME}
-\date{18 May 2026}
+\title{Decomposing Uncertainty in Deep Neural Networks via the Variational Information Bottleneck and Stochastic Weight Averaging-Gaussian}
+\author{JUSTIN UPSON}
+\CID{06051540}
+\supervisor{DR EFTHYMIOS COSTA and COSUPERVISOR NAME}
+\date{\today}
 %For today's date, use:
 %\date{\today}
 \logoimg{}
@@ -32,14 +32,18 @@
 \maketitle
 
 % Generates plagiarism declaration
-\declarationname{STUDENT'S NAME}
-\declarationdate{DATE}
+\declarationname{JUSTIN UPSON}
+\declarationdate{\today}
 \declaration 
 
 \begin{acknowledgements}
-    In the acknowledgments, you should account for anyone who supported you during your research. This could include family, your research peer group, other students, research group members, your supervisor, data providers, external partners, any computing service used, any financial support. 
-    
-    If your research peer group, other students, research group members, or your supervisors made substantive contributions towards your report -- e.g. they identified suitable methods, provided code or contributed a sub-analysis -- you must acknowledge their precise contribution here.
+    I would like to express my sincere gratitude to my supervisor, Dr Efthymios Costa, for his continued guidance, patience, and insight throughout this project. His feedback shaped both the direction of the research and my understanding of the ideas underlying it, and I am grateful for the time and thought he gave to his work.
+
+    I would also like to thank the Department of Mathematics at Imperial College London for providing the resources and environment that made this research possible.
+
+    To my friends, thank you for the encouragement, the distractions when needed, and the willingness to listen to me talk about uncertainty decomposition far more than anyone reasonably should. 
+
+    And finally, to my family, thank you for your unwavering belief in me and for the sacrifices you have made to allow me to pursue this path. None of this would have been possible without you.
 \end{acknowledgements}
 
 %=================================================================
@@ -50,7 +54,7 @@
 
 
 \begin{abstract}
-    Abstracts should be no longer than 300 words, and similar in style to a general science or statistics research paper.
+    Abstracts should be written last (as they summarise the results). Abstracts should be no longer than 300 words, and similar in style to a general science or statistics research paper.
 \end{abstract}
 
 %===============================================================
@@ -122,6 +126,19 @@ If needed, subsections can also have subsubsections within them. Keep subsection
 
 
 \paragraph{Paragraphs.} In the rare event that you need a more deeply nested structure within a subsubsection, the \texttt{\textbackslash paragraph\{\}} command can be useful. 
+
+\subsection{Baselines}
+To establish the effectiveness of our VIB-SWAG based approach, we compare its findings against five baselines:
+
+\begin{itemize}
+    \item The deterministic baseline:
+    \item MC Dropout???
+    \item SWAG (on its own)
+    \item VIB (on its own)
+    \item Deep ensemble of 5 independently trained networks???
+\end{itemize}
+
+
 
 \section{Results}
 
